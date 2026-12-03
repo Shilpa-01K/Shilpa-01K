@@ -26,6 +26,7 @@ I'm passionate about working with data, identifying trends, solving business pro
 
 🔗 [View My Project on GitHub](https://github.com/Shilpa-01K/retail-sales-business-analysis)
 
+
 ### 🎯 Currently Learning
 
 - Advanced SQL for Data Analytics
