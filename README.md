@@ -14,29 +14,23 @@ I'm passionate about working with data, identifying trends, solving business pro
 - **Business Intelligence:** Power BI, Tableau
 - **Other Skills:** Data Validation, KPI Reporting, Data Visualization
 
-### 📊 Featured Project
+### 📊 Featured Projects
 
-**Retail Sales & Business Performance Analysis**
+**1. Retail Sales Analysis Using MySQL** | MySQL
 
-- Analyzed 500 retail sales records using Microsoft Excel.
-- Performed data cleaning and created calculated columns.
-- Developed PivotTables, PivotCharts, and KPI summaries.
-- Built an interactive dashboard with Category and Region slicers.
-- Identified business insights across product categories, regions, and sales channels.
+- Analyzed a 2,500-record retail sales dataset to evaluate sales performance, customer behaviour, product performance and regional trends.
+- Performed data quality checks, including duplicate detection, missing-value checks and sales validation.
+- Used SQL queries involving aggregations, joins, subqueries, CTEs, CASE statements and window functions to derive business insights.
+- Organized SQL scripts, dataset, project documentation and analysis screenshots in GitHub.
 
-🔗 [View My Project on GitHub](https://github.com/Shilpa-01K/retail-sales-business-analysis)
+🔗 [View MySQL Project](https://github.com/Shilpa-01K/Retail-Sales-Analysis-SQL)
 
-1. Retail Sales Analysis Using MySQL | MySQL
+**2. Retail Sales & Business Performance Analysis** | Microsoft Excel
 
-Analyzed a 2,500-record retail sales dataset to evaluate sales performance, customer behaviour, product performance and regional trends.
+- Analyzed retail sales records using PivotTables, PivotCharts and KPI calculations.
+- Built an interactive dashboard to explore business performance and sales trends.
 
-Performed data quality checks, including duplicate detection, missing-value checks and sales validation.
-
-Used SQL queries involving aggregations, joins, subqueries, CTEs, CASE statements and window functions to derive business insights.
-
-Organized SQL scripts, dataset, project documentation and analysis screenshots in GitHub.
-
-🔗 View Excel Project
+🔗 [View Excel Project](https://github.com/Shilpa-01K/retail-sales-business-analysis)
 
 
 ### 🎯 Currently Learning
