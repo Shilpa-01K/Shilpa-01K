@@ -1,6 +1,6 @@
 # Hi, I'm Shilpa Kodapaka! 👋
 
-### Aspiring Data Analyst | Excel | SQL | Python | Power BI
+###  Data Analyst | Excel | SQL | Python | Power BI
 
 I'm an aspiring Data Analyst with approximately 2 years of professional experience in Technical Support and Trust & Safety operations.
 
@@ -25,6 +25,18 @@ I'm passionate about working with data, identifying trends, solving business pro
 - Identified business insights across product categories, regions, and sales channels.
 
 🔗 [View My Project on GitHub](https://github.com/Shilpa-01K/retail-sales-business-analysis)
+
+1. Retail Sales Analysis Using MySQL | MySQL
+
+Analyzed a 2,500-record retail sales dataset to evaluate sales performance, customer behaviour, product performance and regional trends.
+
+Performed data quality checks, including duplicate detection, missing-value checks and sales validation.
+
+Used SQL queries involving aggregations, joins, subqueries, CTEs, CASE statements and window functions to derive business insights.
+
+Organized SQL scripts, dataset, project documentation and analysis screenshots in GitHub.
+
+🔗 View Excel Project
 
 
 ### 🎯 Currently Learning
